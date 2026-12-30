@@ -1,0 +1,17 @@
+dota-2-replay-analyzer
+replay-analyzer
+dota-2-replay
+build-orders
+unit-counters
+match-log
+economy-plan
+saved-profiles
+quick-restore
+dota-2
+dota-2-windows
+dota-2-tool
+dota-2-save-editor
+dota-2-config-editor
+dota
+replay
+analyzer
